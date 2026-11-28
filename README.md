@@ -1,10 +1,15 @@
 <!-- Header Banner -->
 ![Header](https://capsule-render.vercel.app/api?type=rect&color=0:1a1423,50:372549,100:b75d69&height=230&section=header&text=Disha%20Shetty&fontSize=50&fontColor=f7d1cd&animation=fadeIn&fontAlignY=42&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Intelligent%20Systems&descAlignY=64&descSize=18)
 
-<!-- Minimalist 2D Flat Vector Illustration -->
+<!-- 2D Flat Vector Illustration -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="0" height="0" alt="" />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=1000&color=B75D69&center=true&vCenter=true&width=680&lines=Designing+Scalable+Machine+Learning+and+AI+Solutions;Building+Data-Driven+Systems+with+Real-World+Impact;Exploring+Deep+Learning%2C+NLP%2C+and+Generative+AI" alt="Typing Tagline" />
+  <img src="https://illustrations.popsy.co/pink/woman-on-laptop.svg" width="300" alt="2D Woman on Laptop Illustration"/>
+</p>
+
+<h2 align="center">Building Intelligent Systems with Practical Impact</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3200&pause=1000&color=B75D69&center=true&vCenter=true&width=680&lines=Designing+Scalable+Machine+Learning+and+AI+Solutions;Building+Data-Driven+Systems+with+Real-World+Impact;Exploring+Deep+Learning%2C+NLP%2C+and+Generative+AI" alt="Typing Tagline"/>
 </p>
 
 <br/>
@@ -88,17 +93,17 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deec0de-s&show_icons=true&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="GitHub Stats"/>
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deec0de-s&layout=compact&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=deec0de-s&theme=rose-pine&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=rose-pine&hide_border=true&border_radius=12" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deec0de-s&bg_color=1a1423&color=f7d1cd&line=b75d69&point=eacdc2&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=1a1423&color=f7d1cd&line=b75d69&point=eacdc2&area=true&hide_border=true" alt="Contribution Activity Graph"/>
 </p>
 
 ---
