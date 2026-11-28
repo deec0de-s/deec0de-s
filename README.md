@@ -3,7 +3,7 @@
 
 <!-- 2D Female Developer Illustration -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="380" alt="2D Female Developer Illustration"/>
+  <img src="./assets/girl-developer.png" width="460" alt="2D Female AI Engineer Illustration"/>
 </p>
 
 <h2 align="center">Building Intelligent Systems with Practical Impact</h2>
