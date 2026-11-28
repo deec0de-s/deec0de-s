@@ -93,17 +93,17 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deec0de-s&show_icons=true&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="GitHub Stats"/>
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deec0de-s&layout=compact&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=rose_pine&hide_border=true&border_radius=12" height="175" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=deec0de-s&theme=rose_pine&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=rose-pine&hide_border=true&border_radius=12" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deec0de-s&bg_color=1a1423&color=f7d1cd&line=b75d69&point=eacdc2&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=1a1423&color=f7d1cd&line=b75d69&point=eacdc2&area=true&hide_border=true" alt="Contribution Activity Graph"/>
 </p>
 
 ---
