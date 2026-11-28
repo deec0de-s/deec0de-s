@@ -1,9 +1,9 @@
 <!-- Header Banner -->
 ![Header](https://capsule-render.vercel.app/api?type=rect&color=0:1a1423,50:372549,100:b75d69&height=230&section=header&text=Disha%20Shetty&fontSize=50&fontColor=f7d1cd&animation=fadeIn&fontAlignY=42&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Intelligent%20Systems&descAlignY=64&descSize=18)
 
-<!-- 2D Flat Vector Illustration -->
+<!-- 2D Female Developer Illustration -->
 <p align="center">
-  <img src="https://illustrations.popsy.co/pink/woman-on-laptop.svg" width="300" alt="2D Woman on Laptop Illustration"/>
+  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="380" alt="2D Female Developer Illustration"/>
 </p>
 
 <h2 align="center">Building Intelligent Systems with Practical Impact</h2>
