@@ -1,9 +1,9 @@
 <!-- Header Banner -->
 ![Header](https://capsule-render.vercel.app/api?type=rect&color=0:1a1423,50:372549,100:b75d69&height=230&section=header&text=Disha%20Shetty&fontSize=50&fontColor=f7d1cd&animation=fadeIn&fontAlignY=42&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Intelligent%20Systems&descAlignY=64&descSize=18)
 
-<!-- 2D Female Developer Illustration -->
+<!-- 2D Female Developer Animation -->
 <p align="center">
-  <img src="./assets/girl-developer.png" width="460" alt="2D Female AI Engineer Illustration"/>
+  <img src="https://drive.google.com/uc?export=view&id=1Gypvw44sopRqwFSDjXp4qKOoEPYaojnG" width="460" alt="2D Female AI Engineer Animation"/>
 </p>
 
 <h2 align="center">Building Intelligent Systems with Practical Impact</h2>
@@ -18,14 +18,14 @@
 
 **AI Engineer** focused on architecting, training, and deploying intelligent systems that bridge research and production.
 
-* **Core Focus:** Machine Learning, Deep Learning, Natural Language Processing, and Generative AI workflows
-* **Engineering Philosophy:** Clean data pipelines, reproducible experiments, and measurable real-world performance
-* **Currently Exploring:** Agentic AI architectures, model evaluation pipelines, and scalable inference deployment
+- **Core Focus:** Machine Learning, Deep Learning, Natural Language Processing, and Generative AI workflows
+- **Engineering Philosophy:** Clean data pipelines, reproducible experiments, and measurable real-world performance
+- **Currently Exploring:** Agentic AI architectures, model evaluation pipelines, and scalable inference deployment
 
 **Highlights & Credentials**
-* Built end-to-end AI prototypes across predictive analytics, computer vision, and conversational systems
-* Experienced in taking models from exploratory notebooks to production-ready APIs
-* Completed specialized coursework and hands-on builds in Machine Learning and Software Engineering
+- Built end-to-end AI prototypes across predictive analytics, computer vision, and conversational systems
+- Experienced in taking models from exploratory notebooks to production-ready APIs
+- Completed specialized coursework and hands-on builds in Machine Learning and Software Engineering
 
 ---
 
@@ -99,7 +99,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=rose-pine&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=rose_pine&hide_border=true&border_radius=12" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
