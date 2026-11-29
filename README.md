@@ -6,8 +6,6 @@
   <img src="https://drive.google.com/uc?export=view&id=1Gypvw44sopRqwFSDjXp4qKOoEPYaojnG" width="460" alt="2D Female AI Engineer Animation"/>
 </p>
 
-<h2 align="center">Building Intelligent Systems with Practical Impact</h2>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3200&pause=1000&color=B75D69&center=true&vCenter=true&width=680&lines=Designing+Scalable+Machine+Learning+and+AI+Solutions;Building+Data-Driven+Systems+with+Real-World+Impact;Exploring+Deep+Learning%2C+NLP%2C+and+Generative+AI" alt="Typing Tagline"/>
 </p>
